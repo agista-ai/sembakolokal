@@ -1,0 +1,301 @@
+{
+  "nextKategoriId": 5,
+  "nextKecamatanId": 6,
+  "nextUmkmId": 15,
+  "nextAdminId": 3,
+  "kategori_umkm": [
+    {
+      "id_kategori": 1,
+      "nama_kategori": "Warung Sembako"
+    },
+    {
+      "id_kategori": 2,
+      "nama_kategori": "Agen Beras & Gas"
+    },
+    {
+      "id_kategori": 3,
+      "nama_kategori": "Toko Kelontong 24 Jam"
+    },
+    {
+      "id_kategori": 4,
+      "nama_kategori": "Pasar Segar & Sayur"
+    }
+  ],
+  "kecamatan": [
+    {
+      "id_kecamatan": 1,
+      "nama_kecamatan": "Merawang (Desa Balunijuk)"
+    },
+    {
+      "id_kecamatan": 2,
+      "nama_kecamatan": "Mendo Barat"
+    },
+    {
+      "id_kecamatan": 3,
+      "nama_kecamatan": "Pemali"
+    },
+    {
+      "id_kecamatan": 4,
+      "nama_kecamatan": "Sungailiat"
+    },
+    {
+      "id_kecamatan": 5,
+      "nama_kecamatan": "Puding Besar"
+    }
+  ],
+  "umkm": [
+    {
+      "id_umkm": 1,
+      "nama_umkm": "Toko Dani Balunijuk",
+      "id_kategori": 1,
+      "id_kecamatan": 1,
+      "pemilik": "Bapak Dani",
+      "no_wa": "6281271001122",
+      "jam_operasional": "06:00 - 21:30 WIB",
+      "alamat": "Jl. Raya Balunijuk RT 04, Dusun III, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Menyediakan beras pulen, minyak goreng kemasan & curah, telur ayam, gula pasir, mie instan, serta bumbu dapur lengkap untuk warga Dusun III Balunijuk.",
+      "status_buka": true,
+      "latitude": -2.0638,
+      "longitude": 106.0821,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 2,
+      "nama_umkm": "Toko Sembako Septi",
+      "id_kategori": 1,
+      "id_kecamatan": 1,
+      "pemilik": "Ibu Septi",
+      "no_wa": "6281373445566",
+      "jam_operasional": "06:30 - 21:00 WIB",
+      "alamat": "Dusun I, RT/RW 002, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Sembako harian keluarga dan anak kos sekitar Balunijuk: beras 5kg/10kg, minyak goreng, tepung terigu, kecap, kopi, dan air galon isi ulang.",
+      "status_buka": true,
+      "latitude": -2.0681,
+      "longitude": 106.0794,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 3,
+      "nama_umkm": "Kedai Ucu Gerbang UBB",
+      "id_kategori": 3,
+      "id_kecamatan": 1,
+      "pemilik": "Bang Ucu",
+      "no_wa": "6285268112233",
+      "jam_operasional": "Buka 24 Jam",
+      "alamat": "Dusun I, Area Gerbang Masuk Kampus Terpadu UBB, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Toko kelontong andalan mahasiswa UBB & warga sekitar kampus: mie instan, telur, beras kemasan 1kg, galon air mineral, token listrik, dan kebutuhan harian.",
+      "status_buka": true,
+      "latitude": -2.0695,
+      "longitude": 106.0779,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 4,
+      "nama_umkm": "Toko Rosidah",
+      "id_kategori": 1,
+      "id_kecamatan": 1,
+      "pemilik": "Ibu Rosidah",
+      "no_wa": "6281929003344",
+      "jam_operasional": "06:00 - 20:30 WIB",
+      "alamat": "RT 005 Dusun II, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Warung sembako warga Dusun II Balunijuk menyediakan bahan pokok harian, gula merah, garam, minyak goreng, teh, serta jajanan pasar pagi.",
+      "status_buka": true,
+      "latitude": -2.0615,
+      "longitude": 106.0848,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 5,
+      "nama_umkm": "Sembako Eko Balunijuk",
+      "id_kategori": 2,
+      "id_kecamatan": 1,
+      "pemilik": "Bapak Eko Sugiarto",
+      "no_wa": "6281278904455",
+      "jam_operasional": "07:00 - 20:00 WIB",
+      "alamat": "Dusun II, RT/RW 004, Jl. Raya Balunijuk, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Agen eceran dan grosir beras karungan, tukar tabung gas LPG 3kg dan 12kg, minyak goreng jerigen, serta galon air mineral siap antar area Balunijuk.",
+      "status_buka": true,
+      "latitude": -2.0602,
+      "longitude": 106.0865,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 6,
+      "nama_umkm": "Toko Kelontong Apsah",
+      "id_kategori": 1,
+      "id_kecamatan": 1,
+      "pemilik": "Ibu Apsah",
+      "no_wa": "6285377889900",
+      "jam_operasional": "06:00 - 21:00 WIB",
+      "alamat": "Jl. Dusun III, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Toko kelontong kebutuhan pokok harian warga Dusun III Balunijuk: beras, minyak goreng, gula pasir, sabun, deterjen, dan perlengkapan rumah tangga.",
+      "status_buka": true,
+      "latitude": -2.0589,
+      "longitude": 106.0879,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 7,
+      "nama_umkm": "Toko Ilham Balunijuk",
+      "id_kategori": 1,
+      "id_kecamatan": 1,
+      "pemilik": "Bapak Ilham",
+      "no_wa": "6281288112299",
+      "jam_operasional": "06:30 - 21:00 WIB",
+      "alamat": "Dusun I, RT 002, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Menyediakan sembako lengkap untuk kebutuhan dapur sehari-hari, telur ayam, tepung terigu, kecap, serta gas LPG 3kg.",
+      "status_buka": true,
+      "latitude": -2.0672,
+      "longitude": 106.0803,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 8,
+      "nama_umkm": "Toko Rejab",
+      "id_kategori": 1,
+      "id_kecamatan": 1,
+      "pemilik": "Bapak Rejab",
+      "no_wa": "6285788990011",
+      "jam_operasional": "06:00 - 21:30 WIB",
+      "alamat": "Dusun I, Sekitar Gang Mahoni, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Warung kelontong keluarga dan mahasiswa di sekitar Gang Mahoni menyediakan beras eceran, minyak goreng, mie instan, dan air mineral galon.",
+      "status_buka": true,
+      "latitude": -2.0664,
+      "longitude": 106.0785,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 9,
+      "nama_umkm": "Perdagangan Elizah",
+      "id_kategori": 3,
+      "id_kecamatan": 1,
+      "pemilik": "Ibu Elizah",
+      "no_wa": "6281366778801",
+      "jam_operasional": "Buka 24 Jam",
+      "alamat": "Dusun I, Simpang 3 Kampus UBB, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Kios kebutuhan harian di Simpang 3 Kampus UBB: air minum, kopi, roti, telur, minyak goreng kemasan, serta sembako praktis untuk anak kos.",
+      "status_buka": true,
+      "latitude": -2.0704,
+      "longitude": 106.0764,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 10,
+      "nama_umkm": "Agen Sayur & Sembako Witri",
+      "id_kategori": 4,
+      "id_kecamatan": 1,
+      "pemilik": "Ibu Witri",
+      "no_wa": "6285267114422",
+      "jam_operasional": "05:30 - 17:00 WIB",
+      "alamat": "Dusun III, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Sayuran segar pagi hari, cabai, bawang merah/putih, tempe tahu, ikan segar, santan kelapa, dan bumbu dapur untuk warga Balunijuk.",
+      "status_buka": true,
+      "latitude": -2.0574,
+      "longitude": 106.0894,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 11,
+      "nama_umkm": "Toko Husni Balunijuk",
+      "id_kategori": 2,
+      "id_kecamatan": 1,
+      "pemilik": "Bapak Husni",
+      "no_wa": "6281990112255",
+      "jam_operasional": "07:00 - 20:30 WIB",
+      "alamat": "Jl. Raya Balunijuk, Dusun I, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Menyediakan beras karungan berbagai ukuran, minyak goreng, gula pasir, terigu, serta tukar tabung gas LPG 3kg dan galon isi ulang.",
+      "status_buka": true,
+      "latitude": -2.0653,
+      "longitude": 106.0811,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 12,
+      "nama_umkm": "Toko Yuni",
+      "id_kategori": 3,
+      "id_kecamatan": 1,
+      "pemilik": "Ibu Yuni",
+      "no_wa": "6285678901122",
+      "jam_operasional": "06:00 - 23:00 WIB",
+      "alamat": "Dusun I, Kawasan Kos Mahasiswa UBB, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Warung kelontong ramah mahasiswa menyediakan beras kemasan 1kg-5kg, telur, minyak goreng mini, mie instan, alat mandi, dan token listrik.",
+      "status_buka": true,
+      "latitude": -2.0712,
+      "longitude": 106.0788,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 13,
+      "nama_umkm": "Toko Siti Balunijuk",
+      "id_kategori": 1,
+      "id_kecamatan": 1,
+      "pemilik": "Ibu Siti",
+      "no_wa": "6281271223344",
+      "jam_operasional": "06:30 - 20:30 WIB",
+      "alamat": "Jl. Desa Balunijuk, Dusun II, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Toko sembako harian menyediakan bahan pokok rumah tangga: beras, gula merah, garam, minyak goreng, kecap, sarden, dan kebutuhan dapur.",
+      "status_buka": true,
+      "latitude": -2.0626,
+      "longitude": 106.0837,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id_umkm": 14,
+      "nama_umkm": "Kedai Pasundan Balunijuk",
+      "id_kategori": 1,
+      "id_kecamatan": 1,
+      "pemilik": "Kang Asep",
+      "no_wa": "6285388997766",
+      "jam_operasional": "07:00 - 21:00 WIB",
+      "alamat": "Dusun I, Jl. Raya Balunijuk, Desa Balunijuk, Kec. Merawang",
+      "deskripsi": "Menyediakan sembako harian, bumbu masakan Nusantara, telur, beras, minyak goreng, serta makanan ringan khas Sunda untuk warga dan mahasiswa.",
+      "status_buka": true,
+      "latitude": -2.0688,
+      "longitude": 106.0769,
+      "updated_at": "2026-12-03T08:00:00.000Z"
+    }
+  ],
+  "admin_users": [
+    {
+      "id_admin": 1,
+      "username": "admin",
+      "nama_lengkap": "Pengelola UMKM Balunijuk",
+      "role": "super_admin",
+      "id_umkm": null,
+      "password_hash": "9acb08a9cb1ef113d55843d247d6ddc8:931e3378020e81c305a9e3fbd51d471e047015f3d875cd832bee46bf0822ace99c19aed590293676dc3b514124867f9b0de0f2f15d4fba4ce4d664eb0a47496f",
+      "created_at": "2026-12-03T18:47:33.442Z"
+    },
+    {
+      "id_admin": 2,
+      "username": "admin_kedai_ucu_gerbang_ub",
+      "nama_lengkap": "Bang Ucu",
+      "role": "store_admin",
+      "id_umkm": 3,
+      "password_hash": "d3549ce9cd5abe76ca9c57d356bc81e7:442513013a10545eecc711eed2bc9b15b750c2f27c76dfe4c112e76751f53468587a96261810b771d104ccef3be2822fa0f9dc84bbaa18cd769d5a0bddc8f836",
+      "created_at": "2026-12-03T18:47:48.641Z"
+    }
+  ],
+  "chat_messages": [
+    {
+      "id_pesan": 2,
+      "id_umkm": 3,
+      "room_id": "umkm-3-buyerc94234a6dcca",
+      "client_msg_id": "e5408ca9-96cd-45e4-9d44-ccc2501987cb",
+      "sender_role": "pembeli",
+      "sender_name": "Pembeli Balunijuk",
+      "pesan": "hallo",
+      "created_at": "2026-12-03T18:47:24.066Z"
+    },
+    {
+      "id_pesan": 3,
+      "id_umkm": 3,
+      "room_id": "umkm-3-buyerc94234a6dcca",
+      "client_msg_id": "acbd5c3f-6b47-4f8a-a5da-19cd5902a462",
+      "sender_role": "penjual",
+      "sender_name": "Bang Ucu",
+      "pesan": "Bisa pesan antar sekitar Balunijuk, silakan kirim patokan alamat/kos.",
+      "created_at": "2026-12-03T18:48:01.664Z"
+    }
+  ],
+  "nextChatId": 4
+}
